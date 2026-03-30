@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Limbo Dashboard Allocator V3B</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background: #0F1422;
+      color: #E2E8F0;
+      line-height: 1.7;
+    }
+    h1 { color: #8B5CF6; font-size: 1.6rem; }
+    h2 { color: #A78BFA; font-size: 1.15rem; margin-top: 2rem; }
+    p, li { color: #CBD5E1; }
+    a { color: #8B5CF6; }
+    .updated { color: #64748B; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: March 29, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>Limbo Dashboard Allocator V3B ("the Extension") is a browser extension that provides a visual dashboard overlay for the Limbo game on yeet.com. This privacy policy explains how the Extension handles user data.</p>
+
+  <h2>2. Data Collection</h2>
+  <p>The Extension does <strong>not</strong> collect, transmit, store, or share any personal data. Specifically:</p>
+  <ul>
+    <li>No personal information is collected (name, email, address, etc.).</li>
+    <li>No browsing history or activity is tracked.</li>
+    <li>No analytics, telemetry, or usage data is sent to any server.</li>
+    <li>No cookies are created or read by the Extension.</li>
+    <li>No data is shared with third parties.</li>
+  </ul>
+
+  <h2>3. Local Storage</h2>
+  <p>The Extension stores user preferences and session state (such as selected tier, mode, and spin history) exclusively in the browser's <code>localStorage</code> on the user's device. This data never leaves the device and is only accessible on the domain where it was created (games.yeet.com).</p>
+
+  <h2>4. Network Requests</h2>
+  <p>The Extension intercepts fetch responses on games.yeet.com solely to read game results displayed in the dashboard. It does <strong>not</strong> modify, redirect, or inject any network requests. No data is sent to external servers.</p>
+
+  <h2>5. Permissions</h2>
+  <p>The Extension requests the following permissions:</p>
+  <ul>
+    <li><strong>activeTab</strong> — Required to interact with the current tab when the user clicks the extension popup.</li>
+    <li><strong>scripting</strong> — Required to execute scripts that check the dashboard status from the popup.</li>
+    <li><strong>Host permission (yeet.com, games.yeet.com)</strong> — Required to inject the dashboard content script into the game page.</li>
+  </ul>
+  <p>These permissions are used exclusively for the Extension's core functionality and not for data collection.</p>
+
+  <h2>6. Third-Party Services</h2>
+  <p>The Extension does not use any third-party services, SDKs, libraries, or APIs.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>The Extension is not directed at children under 18. The underlying platform (yeet.com) requires users to be of legal gambling age in their jurisdiction.</p>
+
+  <h2>8. Changes to This Policy</h2>
+  <p>Any updates to this privacy policy will be reflected in a new version of the Extension and on this page. The "Last updated" date at the top will be revised accordingly.</p>
+
+  <h2>9. Contact</h2>
+  <p>If you have questions about this privacy policy, please open an issue on the Extension's support page or contact the developer through the Chrome Web Store listing.</p>
+</body>
+</html>
